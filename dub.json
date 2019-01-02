@@ -1,0 +1,10 @@
+{
+    "name": "monitor_ctl",
+    "targetType": "executable",
+    "dependencies": {},
+    "versions": ["WindowsXP","ANSI"],
+    "libs":["C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.17763.0\\um\\x86\\dxva2",
+"C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.17763.0\\um\\x86\\user32"
+    ],
+    "importPaths" : [ ],
+}

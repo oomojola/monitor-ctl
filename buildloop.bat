@@ -1,1 +1,1 @@
-watchman --if *.d -- rdmd src\main.d
+watchman --if *.json --if *.d -- dub run --arch=x86_mscoff %*
